@@ -24,6 +24,7 @@ env/
 chroma_entity_db/
 **/chroma_entity_db/
 
+
 # SQLite databases
 *.db
 *.sqlite
@@ -32,6 +33,8 @@ chroma_entity_db/
 # Runtime data
 SEMEVAL25_NER_T2/
 
+# Excluded application dependency file
+app/dependencies.py
 # Logs
 *.log
 
