@@ -35,6 +35,13 @@ SEMEVAL25_NER_T2/
 # Logs
 *.log
 
+# Local execution and runtime files
+run.py
+user_base.py
+model.log
+test_gemma.py
+create_folder_files.py
 # Local environment snapshots
 conda_packages.txt
 homebrew_packages.txt
+workflow_results.json
